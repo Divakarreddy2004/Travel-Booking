@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanderly | Explore the World</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <!-- favicon -->
+    <link rel="icon" href="./assets/images/logo-search-grid-2x.png" type="image/png" />
+
+    <meta name="description" content="Wanderly — Book trips, explore destinations, and plan adventures easily." />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Header brand (uses local logo asset) -->
+        <a href="#" class="brand" aria-label="Wanderly home">
+          <img
+            src="./assets/images/logo-search-grid-2x.png"
+            alt="Wanderly Logo"
+            class="main-logo"
+            id="siteLogo"
+            decoding="async"
+            width="160"
+            height="48"
+          />
+        </a>
+
+        <nav class="main-nav" role="navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="hamburger" aria-label="Menu">☰</button>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Discover Your Next Adventure</h1>
+        <p>Flights, hotels, and experiences — all in one place.</p>
+        <div class="hero-ctas">
+          <a href="#destinations" class="btn primary">Explore Destinations</a>
+          <a href="#offers" class="btn ghost">View Offers</a>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="destinations" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Popular Destinations</h2>
+            <div class="filters" role="toolbar" aria-label="Destination filters">
+              <button class="filter active" data-filter="all">All</button>
+              <button class="filter" data-filter="beach">Beach</button>
+              <button class="filter" data-filter="mountain">Mountain</button>
+              <button class="filter" data-filter="city">City</button>
+            </div>
+          </div>
+
+          <div class="search-bar" style="display:flex; gap:0.5rem; margin-bottom: 1.5rem;">
+            <input type="text" id="searchInput" placeholder="Search destinations..." style="flex-grow: 1; padding: 0.6rem; border-radius: 8px; border: 1px solid #e6eef6;">
+            <select id="selectCategory" style="padding: 0.6rem; border-radius: 8px; border: 1px solid #e6eef6;">
+                <option value="all">All Categories</option>
+                <option value="beach">Beach</option>
+                <option value="mountain">Mountain</option>
+                <option value="city">City</option>
+            </select>
+            <button id="searchBtn" class="btn primary small">Search</button>
+          </div>
+
+          <div id="cards" class="cards-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="offers" class="section highlights">
+        <div class="container">
+          <h2>Why Travel With Us</h2>
+          <div class="features-grid">
+            <div class="feature">
+              <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Flexible Booking" class="feature-icon" />
+              <h4>Flexible Booking</h4>
+              <p>Change or cancel dates with zero fees on eligible bookings.</p>
+            </div>
+
+            <div class="feature">
+              <img src="https://cdn-icons-png.flaticon.com/512/626/626013.png" alt="Secure Payments" class="feature-icon" />
+              <h4>Secure Payments</h4>
+              <p>Pay with trusted gateways using encryption for your safety.</p>
+              <div class="gateway-logos">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" class="gateway-logo" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard" class="gateway-logo" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/PayPal_logo.svg" alt="PayPal" class="gateway-logo" />
+              </div>
+            </div>
+
+            <div class="feature">
+              <img src="https://cdn-icons-png.flaticon.com/512/3059/3059997.png" alt="24/7 Support" class="feature-icon" />
+              <h4>24/7 Support</h4>
+              <p>Our customer care team is always available to help you.</p>
+              <div class="support-logos">
+                <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Chat" class="gateway-logo" />
+                <img src="https://cdn-icons-png.flaticon.com/512/159/159832.png" alt="Phone" class="gateway-logo" />
+                <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Mail" class="gateway-logo" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container">
+          <h2>About Wanderly</h2>
+          <p>
+            Wanderly is dedicated to transforming the way you travel. We are a premier digital travel platform committed to providing seamless booking experiences for flights, hotels, and curated vacation packages across the globe. Our mission is to inspire adventure and make exploring the world effortless and accessible, offering exceptional value and 24/7 support for every journey you plan.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form id="contactForm" class="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" type="text" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" type="email" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4"></textarea>
+          </div>
+          <div class="form-row">
+            <button class="btn primary" type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner" style="display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;">
+        <img src="./assets/images/logo-search-grid-2x.png" alt="Wanderly" style="height:36px;width:auto;border-radius:6px;">
+        <p>&copy; <span id="year"></span> Wanderly — Explore the World.</p>
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="modalRoot" aria-hidden="true"></div>
+
+    <!-- Data and main script -->
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
